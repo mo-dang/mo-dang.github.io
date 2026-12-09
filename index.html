@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>모르면 당한다</title>
-<meta name="description" content="사기 문자·전화, 눌러도 될지 3분 테스트로 확인하고 진짜 같은 모의 훈련으로 연습해 보세요. 당했을 때 바로 할 일도 정리했어요.">
+<meta name="description" content="진짜 같은 사기 전화·문자·메신저를 미리 받아 보는 실전 모의 훈련. 당했을 때 바로 할 일과 3분 테스트도 있어요.">
 <meta name="theme-color" content="#cf1f33">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="모르면 당한다">
-<meta property="og:title" content="모르면 당한다 · 이 문자, 눌러도 될까요?">
-<meta property="og:description" content="3분 테스트 · 실전 모의 훈련 · 당했을 때 할 일. 정부·금융기관 공개 자료로 확인했어요.">
+<meta property="og:title" content="모르면 당한다 · 사기 전화, 미리 받아 보세요">
+<meta property="og:description" content="실전 모의 훈련 · 당했을 때 할 일 · 3분 테스트. 화면 속 연습이라 실제로는 아무것도 가지 않아요.">
 <meta property="og:url" content="https://mo-dang.github.io/">
 <meta property="og:image" content="https://mo-dang.github.io/brand/og.png">
 <meta property="og:image:width" content="1200">
@@ -49,7 +49,10 @@ nav a.l:hover,nav a.l:focus-visible{text-decoration:underline;text-underline-off
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:14px}
 .hero p{font-size:19px;margin:0 0 22px;max-width:34ch}
-.phone{order:-1;display:flex;justify-content:center}
+.phone{order:-1;display:flex;flex-direction:column;align-items:center;gap:12px;border:0;background:none;padding:0;color:inherit;font:inherit;cursor:pointer;border-radius:24px}
+.phone:focus-visible{outline:3px solid var(--hl);outline-offset:6px}
+.phcap{font-weight:700;font-size:18px;background:#fff;color:#151821;border-radius:999px;padding:8px 18px}
+.hero .hsafe{font-size:15px;margin:16px 0 0;opacity:.92}
 .phone svg{width:min(100%,360px);height:auto;display:block;filter:drop-shadow(0 18px 0 rgba(0,0,0,.18))}
 .flags{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:10px}
 .flags li{font-size:17px;line-height:1.5}
@@ -370,63 +373,70 @@ footer b{color:#fff;font-family:"Black Han Sans",sans-serif;font-weight:400;font
 .dbox.ai{border-color:#6b5bd6;background:color-mix(in srgb,#6b5bd6 10%,var(--bg))}
 @media(prefers-reduced-motion:no-preference){.dkp{animation:dup .3s ease-out both}@keyframes dup{from{transform:translateY(40%);opacity:0}}.dban{animation:ddrop .4s ease-out both}}
 @media(prefers-reduced-motion:no-preference){.prog i{transition:width .35s ease}.bub.in{animation:rise .35s ease-out both}.opts .opt{animation:rise .3s ease-out both}.stamp{animation:stamp .35s cubic-bezier(.2,1.6,.4,1) both}.shake{animation:shake .4s}@keyframes rise{from{transform:translateY(16px);opacity:0}}@keyframes stamp{from{transform:rotate(-10deg) scale(2.4);opacity:0}to{transform:rotate(-10deg) scale(1);opacity:1}}@keyframes shake{20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}.hlm{animation:sweep .9s ease-out both}.hlm:nth-of-type(2){animation-delay:.25s}.hlm:nth-of-type(3){animation-delay:.5s}@keyframes sweep{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}}
+@media(prefers-reduced-motion:no-preference){.phone .wave{transform-box:fill-box;transform-origin:center;animation:wave 2s ease-out infinite}.phone .w2{animation-delay:1s}.phone .acc{transform-box:fill-box;transform-origin:center;animation:acc 1.2s ease-in-out infinite}@keyframes wave{from{transform:scale(1);opacity:.9}to{transform:scale(1.7);opacity:0}}@keyframes acc{50%{transform:scale(1.1)}}}
 </style>
 </head>
 <body>
 <nav aria-label="주 메뉴"><div class="wrap">
 <a class="logo" href="#top">모르면 당한다</a>
+<a class="l" href="#drill">실전 훈련</a>
 <a class="l" href="#help">당했을 때</a>
 <a class="l" href="#types">사기 유형</a>
-<a class="l" href="#test">3분 테스트</a>
 <a class="l" href="#course">기본 과정</a>
-<a class="l" href="#drill">실전 훈련</a>
 <a class="l" href="#card">비상 카드</a>
+<a class="l" href="#test">3분 테스트</a>
 <button class="now" type="button" data-sos>지금 당했어요</button>
 </div></nav>
 
 <header class="hero band" id="top"><div class="wrap">
 <div>
-<h1>이 문자, 눌러도 될까요?</h1>
-<p>사기는 늘 비슷한 말로 시작합니다. 노란 줄 친 곳만 알아봐도 대부분 걸러집니다.</p>
+<h1>사기 전화, 미리 한 번 받아 보세요</h1>
+<p>진짜처럼 전화가 울리고 문자가 옵니다. 평소 하던 대로 반응해 보면, 어디서 넘어가는지 보여요.</p>
 <ul class="flags">
-<li><mark>서두르게 만드는 말</mark> 오늘까지, 보류, 미납 시 가산</li>
-<li><mark>기관·가족을 사칭</mark> 택배사, 검찰, 은행, "엄마 나야"</li>
-<li><mark>누르게 하는 링크</mark> 비슷하게 생긴 가짜 주소</li>
+<li><mark>전화</mark> 검찰·카드사·대출 사칭, AI로 흉내 낸 가족 목소리</li>
+<li><mark>문자</mark> 택배·과태료·법원 등기·부고</li>
+<li><mark>메신저</mark> "엄마 나야", 로맨스 스캠, 주식 리딩방</li>
 </ul>
-<div class="btns"><a class="btn main" href="#test">3분 테스트 해 보기</a><a class="btn" href="#drill">진짜 같은 전화 받아 보기</a><button class="btn" type="button" data-sos>지금 당했어요</button></div>
+<div class="btns"><button class="btn main" type="button" data-dstart="?">지금 바로 받아 보기</button><a class="btn" href="#drill">상황 골라서 하기</a><button class="btn" type="button" data-sos>지금 당했어요</button></div>
+<p class="hsafe">화면 안에서만 일어나는 연습이에요. 실제 전화·문자는 가지 않고 돈도 빠져나가지 않아요.</p>
 </div>
-<div class="phone" aria-hidden="true">
-<svg viewBox="0 0 360 560" role="img">
-<defs><clipPath id="scr"><rect x="22" y="22" width="316" height="516" rx="30"/></clipPath></defs>
+<button class="phone" type="button" data-dstart="call" aria-label="모의 전화 받아 보기. 누르면 연습 전화가 시작돼요">
+<svg viewBox="0 0 360 560" aria-hidden="true">
+<defs><clipPath id="scr"><rect x="22" y="22" width="316" height="516" rx="30"/></clipPath>
+<linearGradient id="cbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3346"/><stop offset="1" stop-color="#10141c"/></linearGradient></defs>
 <rect x="8" y="8" width="344" height="544" rx="44" fill="#151821"/>
 <rect x="8" y="8" width="344" height="544" rx="44" fill="none" stroke="#3a3f4d" stroke-width="2"/>
 <g clip-path="url(#scr)">
-<rect x="22" y="22" width="316" height="516" fill="#f2f3f6"/>
-<rect x="22" y="22" width="316" height="78" fill="#ffffff"/>
-<circle cx="180" cy="52" r="15" fill="#c9ccd5"/>
-<text x="180" y="88" text-anchor="middle" font-size="14" fill="#4a5060" font-family="Noto Sans KR,sans-serif">#1588-xxxx</text>
-<text x="180" y="128" text-anchor="middle" font-size="13" fill="#8a8f9c" font-family="Noto Sans KR,sans-serif">문자 메시지 · 오후 7:02</text>
-<rect x="40" y="146" width="262" height="196" rx="20" fill="#ffffff"/>
-<rect class="hlm" x="52" y="162" width="150" height="26" rx="4" fill="#ffe14d"/>
-<rect class="hlm" x="52" y="230" width="196" height="26" rx="4" fill="#ffe14d"/>
-<rect class="hlm" x="52" y="298" width="200" height="26" rx="4" fill="#ffe14d"/>
-<g font-family="Noto Sans KR,sans-serif" font-size="17" fill="#151821">
-<text x="58" y="181" font-weight="700">[○○택배]</text>
-<text x="58" y="215">주소지 불일치로 배송이</text>
-<text x="58" y="249" font-weight="700">보류되었습니다. 오늘</text>
-<text x="58" y="283">안에 주소를 수정하세요.</text>
-<text x="58" y="317" fill="#1a56c9" text-decoration="underline">http://xx-택배조회.kr</text>
+<rect x="22" y="22" width="316" height="516" fill="url(#cbg)"/>
+<g font-family="Noto Sans KR,sans-serif" text-anchor="middle">
+<text x="180" y="92" font-size="15" fill="#aab2c3">휴대전화 · 수신 중</text>
+<circle class="wave" cx="180" cy="190" r="58" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+<circle class="wave w2" cx="180" cy="190" r="58" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/>
+<circle cx="180" cy="190" r="52" fill="#c8ced9"/>
+<circle cx="180" cy="176" r="19" fill="#8e97a8"/>
+<path d="M146 228c4-20 18-28 34-28s30 8 34 28z" fill="#8e97a8"/>
+<text x="180" y="300" font-size="30" font-weight="700" fill="#ffffff">모르는 번호</text>
+<text x="180" y="334" font-size="19" fill="#c9cfdb">02-○○○○-○○○○</text>
+<text x="96" y="492" font-size="15" fill="#c9cfdb">거절</text>
+<text x="264" y="492" font-size="15" fill="#c9cfdb">받기</text>
 </g>
-<rect x="40" y="370" width="200" height="54" rx="18" fill="#ffffff"/>
-<text x="58" y="403" font-family="Noto Sans KR,sans-serif" font-size="16" fill="#151821">미수령 시 반송 처리됩니다</text>
-<rect x="22" y="478" width="316" height="60" fill="#ffffff"/>
-<rect x="40" y="490" width="250" height="36" rx="18" fill="#eef0f4"/>
-<circle cx="312" cy="508" r="17" fill="#cf1f33"/>
+<circle cx="96" cy="440" r="32" fill="#e5484d"/>
+<path d="M78 444c10-9 26-9 36 0l-4 7-8-3v-6c-4-1-8-1-12 0v6l-8 3z" fill="#fff"/>
+<g class="acc"><circle cx="264" cy="440" r="32" fill="#2fb45a"/>
+<path d="M252 426c-2 2-2 6 0 10a40 40 0 0 0 16 16c4 2 8 2 10 0l3-4-7-6-4 3a26 26 0 0 1-11-11l3-4-6-7z" fill="#fff"/></g>
 </g>
 <rect x="140" y="30" width="80" height="18" rx="9" fill="#151821"/>
 </svg>
-</div>
+<span class="phcap">눌러서 받아 보기</span>
+</button>
 </div></header>
+
+<section class="band" id="drill" aria-labelledby="h-drill"><div class="wrap">
+<h2 id="h-drill">실전 모의 훈련</h2>
+<p class="lead">진짜처럼 전화가 울리고, 문자와 메신저가 와요. 검찰·카드사·대출 사칭 전화, AI 목소리 가족 전화, 택배·과태료·법원 등기·부고 문자, 가족 사칭, 로맨스 스캠, 주식 리딩방까지 11가지예요. 하나를 골라도 되고, 무엇이 올지 모르게 받아 봐도 돼요. 평소 하던 대로 반응하면, 어디서 알아챘는지와 진짜였다면 무엇을 잃을 뻔했는지 알려 드려요. 벨소리와 목소리가 나와요.</p>
+<p class="dsafe"><b>안심하세요.</b> 모든 일은 이 화면 안에서만 일어나요. 실제 전화·문자는 가지 않고, 돈도 빠져나가지 않으며, 무엇을 눌러도 어디로도 보내지 않아요. 카드번호·인증번호 칸은 화면 속 가짜 키패드라, 누른 숫자를 읽지도 저장하지도 않아요. 들리는 목소리와 얼굴 사진도 컴퓨터로 만든 것이에요. 훈련 중에도 화면 맨 위 '나가기'로 언제든 멈출 수 있어요.</p>
+<div id="dr"></div>
+</div></section>
 
 <section class="sos band" id="help" aria-labelledby="h-help"><div class="wrap">
 <h2 id="h-help">돈이 빠져나갔다면, 지금 바로</h2>
@@ -449,20 +459,6 @@ footer b{color:#fff;font-family:"Black Han Sans",sans-serif;font-weight:400;font
 <p class="lead">문자·전화만이 아니라 가짜 누리집과 앱으로도 많이 당합니다. 무엇으로 오는지 골라 보세요.</p>
 <div class="chips" role="group" aria-label="유형 고르기" id="chips"></div>
 <div class="cards" id="cards"></div>
-</div></section>
-
-<section class="band" id="test" aria-labelledby="h-test"><div class="wrap">
-<h2 id="h-test">3분 테스트: 나는 안 속을까?</h2>
-<p class="lead">영상 속 상황에 누리집·앱 사기까지, <span id="nq"></span>문제 중 10개가 매번 다르게 나와요. 사기범처럼 시간을 재촉하니, 급해도 알아볼 수 있는지 보세요.</p>
-<div class="quiz">
-<div>
-<div class="qhead"><span id="qn"></span><span id="qs"></span><button class="snd" type="button" id="snd" aria-pressed="true">소리 켜짐</button></div>
-<div class="prog"><i id="qbar"></i></div>
-<div class="timer" id="timer" hidden><div class="tb"><i id="tbar"></i></div><b id="tnum" aria-label="남은 시간"></b></div>
-<div class="bub" id="bub"></div>
-</div>
-<div id="qside"></div>
-</div>
 </div></section>
 
 <section class="band" id="card" aria-labelledby="h-card"><div class="wrap">
@@ -493,16 +489,23 @@ footer b{color:#fff;font-family:"Black Han Sans",sans-serif;font-weight:400;font
 <p class="note">지금은 무료예요. 이름과 진도는 이 휴대폰(브라우저)에만 저장되고 어디로도 보내지 않아요. 수료증은 민간 교육 과정 수료 확인서이며, 국가자격·등록 민간자격이 아닙니다.</p>
 </div></section>
 
-<section class="band" id="drill" aria-labelledby="h-drill"><div class="wrap">
-<h2 id="h-drill">실전 모의 훈련</h2>
-<p class="lead">진짜처럼 전화가 울리고, 문자와 메신저가 와요. 검찰·카드사·대출 사칭 전화, AI 목소리 가족 전화, 택배·과태료·법원 등기·부고 문자, 가족 사칭, 로맨스 스캠, 주식 리딩방까지 11가지예요. 평소 하던 대로 반응해 보세요. 어디서 알아챘는지, 진짜였다면 무엇을 잃을 뻔했는지 알려 드려요. 벨소리와 목소리가 나와요.</p>
-<p class="dsafe"><b>안심하세요.</b> 모든 일은 이 화면 안에서만 일어나요. 실제 전화·문자는 가지 않고, 돈도 빠져나가지 않으며, 무엇을 눌러도 어디로도 보내지 않아요. 카드번호·인증번호 칸은 화면 속 가짜 키패드라, 누른 숫자를 읽지도 저장하지도 않아요. 들리는 목소리와 얼굴 사진도 컴퓨터로 만든 것이에요. 훈련 중에도 화면 맨 위 '나가기'로 언제든 멈출 수 있어요.</p>
-<div id="dr"></div>
+<section class="band" id="test" aria-labelledby="h-test"><div class="wrap">
+<h2 id="h-test">3분 테스트: 나는 안 속을까?</h2>
+<p class="lead">영상 속 상황에 누리집·앱 사기까지, <span id="nq"></span>문제 중 10개가 매번 다르게 나와요. 사기범처럼 시간을 재촉하니, 급해도 알아볼 수 있는지 보세요.</p>
+<div class="quiz">
+<div>
+<div class="qhead"><span id="qn"></span><span id="qs"></span><button class="snd" type="button" id="snd" aria-pressed="true">소리 켜짐</button></div>
+<div class="prog"><i id="qbar"></i></div>
+<div class="timer" id="timer" hidden><div class="tb"><i id="tbar"></i></div><b id="tnum" aria-label="남은 시간"></b></div>
+<div class="bub" id="bub"></div>
+</div>
+<div id="qside"></div>
+</div>
 </div></section>
 
 <section class="band alt" id="videos" aria-labelledby="h-videos"><div class="wrap">
 <h2 id="h-videos">16초 퀴즈 영상</h2>
-<p class="lead">유튜브 '모르면 당한다' 채널에 매일 저녁 7시 한 편씩 올라옵니다.</p>
+<p class="lead">유튜브 '모르면 당한다' 채널에 올라온 짧은 퀴즈 영상이에요.</p>
 <div class="vids" id="vids"></div>
 </div></section>
 
@@ -1100,6 +1103,11 @@ DR.addEventListener('click', e => {
   if(t.dataset.ds){ const s = $('dsurp'); return s && s.checked ? dArm(t.dataset.ds, (60 + Math.random() * 120) * 1000, false) : dOpen(t.dataset.ds); }
   if(t.dataset.dc === 'arm') return dArm($('dfs').value, +$('dfd').value * 60000, true);
   if(t.dataset.dc === 'cancel'){ dDisarm(); dHome(); }
+});
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-dstart]'); if(!t) return;
+  const pool = t.dataset.dstart === 'call' ? DSC.filter(s => s.mode === 'call') : DSC;
+  dOpen(pool[Math.floor(Math.random() * pool.length)].id);
 });
 DR.addEventListener('change', e => {
   const t = e.target;
